@@ -1,16 +1,18 @@
-export const dummydata = [{
+import type { Todo } from "../types/todo";
+
+export const dummydata:Todo[] = [{
     "id":1,
     "title":"Do the work",
-    "Todo":true
+    "completed":true
 },
 {
     "id":2,
     "title":"Do leetcode",
-    "Todo":true
+    "completed":false
 },
 {
-    "id":2,
+    "id":3,
     "title":"Do Projects",
-    "Todo":true
+    "completed":false
 },
 ]
